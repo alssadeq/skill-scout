@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "skill-scout",
+  "version": "1.0.0",
+  "description": "Discover, compare, security-review, and prepare AI agent skills for user-approved installation.",
+  "author": {
+    "name": "alssadeq"
+  },
+  "repository": "https://github.com/alssadeq/skill-scout",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "security",
+    "skill-discovery",
+    "supply-chain",
+    "codex",
+    "claude-code",
+    "chatgpt"
+  ]
+}
