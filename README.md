@@ -88,3 +88,18 @@ Issues and pull requests are welcome. Include reproducible evidence for security
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+
+## Installation layouts
+
+This repository includes the same instruction file in platform-specific locations:
+
+- Codex project skill: `.agents/skills/skill-scout/SKILL.md`
+- Claude Code project skill: `.claude/skills/skill-scout/SKILL.md`
+- Portable plugin skill: `skills/skill-scout/SKILL.md`, declared by the root `plugin.json`
+
+For a local project, clone this repository and open the cloned directory in the target agent. Codex and Claude Code discover project-scoped skills from their documented directories. To make a skill available across all projects, copy the corresponding skill folder into the user's documented personal skills directory instead.
+
+For ChatGPT, use the Skills upload or plugin installation flow only when it is available for your account and product surface. ChatGPT Skills availability is currently limited to eligible Business, Enterprise, Healthcare, and Edu users; availability can vary by workspace settings. A GitHub repository URL alone does not install a skill into a ChatGPT account.
+
+No installer, lifecycle hook, MCP server, or executable script is included in this package.
